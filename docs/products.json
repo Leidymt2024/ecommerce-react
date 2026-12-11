@@ -1,0 +1,62 @@
+[
+ {
+  "id": "platano",
+  "name": "Plátano de Canarias IGP",
+  "size": "1 kg",
+  "price": 2.95,
+  "cat": "Frutas y verduras",
+  "island": "Tenerife",
+  "art": "bunch",
+  "color": "#f6d743",
+  "desc": "El plátano con Indicación Geográfica Protegida, más dulce y con sus típicas motitas.",
+  "img": "img/platano.jpg"
+ },
+ {
+  "id": "papas",
+  "name": "Papas antiguas",
+  "size": "2 kg",
+  "price": 6.5,
+  "cat": "Frutas y verduras",
+  "island": "Tenerife",
+  "art": "bag",
+  "color": "#9b7650",
+  "desc": "Variedades tradicionales, perfectas para hacer papas arrugadas con mojo.",
+  "img": "img/papas.jpg"
+ },
+ {
+  "id": "gofio",
+  "name": "Gofio de millo tostado",
+  "size": "500 g",
+  "price": 2.4,
+  "cat": "Despensa",
+  "island": "La Palma",
+  "art": "bag",
+  "color": "#d9a35b",
+  "desc": "Harina de maíz tostado, base de la cocina canaria para desayunos, potajes y postres.",
+  "img": "img/gofio.jpg"
+ },
+ {
+  "id": "mojo-rojo",
+  "name": "Mojo picón rojo",
+  "size": "200 ml",
+  "price": 3.5,
+  "cat": "Despensa",
+  "island": "Gran Canaria",
+  "art": "jar",
+  "color": "#c0392b",
+  "desc": "Salsa de pimienta, ajo, comino y aceite de oliva. Pica lo justo.",
+  "img": "img/mojo-rojo.jpg"
+ },
+ {
+  "id": "mojo-verde",
+  "name": "Mojo verde de cilantro",
+  "size": "200 ml",
+  "price": 3.5,
+  "cat": "Despensa",
+  "island": "Gran Canaria",
+  "art": "jar",
+  "color": "#3c9a4a",
+  "desc": "Fresco y suave, ideal para pescados y papas arrugadas.",
+  "img": "img/mojo-verde.jpg"
+ }
+]
